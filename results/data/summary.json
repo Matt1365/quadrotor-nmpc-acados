@@ -1,0 +1,669 @@
+{
+ "model_check_max_diff": 6.494355844766098e-09,
+ "nominal": {
+  "NMPC": {
+   "t_reach": 1.1400000000000001,
+   "final_error": 0.0058550885486601326,
+   "max_tilt_deg": 30.21290630386583,
+   "max_thrust": 4.767659999998935,
+   "min_thrust": 3.1805669209461485e-12,
+   "solve_time_max_ms": 9.49,
+   "solve_time_p99_ms": 4.685189999999996,
+   "solve_time_median_ms": 1.408,
+   "failures": 0,
+   "diverged": false
+  },
+  "LQR": {
+   "t_reach": null,
+   "final_error": 84.98260568586501,
+   "max_tilt_deg": 522.6190351936926,
+   "max_thrust": 4.76766,
+   "min_thrust": 0.7204491565559787,
+   "solve_time_max_ms": 0.0,
+   "solve_time_p99_ms": 0.0,
+   "solve_time_median_ms": 0.0,
+   "failures": 0,
+   "diverged": true
+  },
+  "J_NMPC": 53.34488110529349
+ },
+ "gust_flight": {
+  "NMPC": {
+   "t_reach": 1.1400000000000001,
+   "final_error": 0.005390745880186408,
+   "max_tilt_deg": 30.212906303865765,
+   "max_thrust": 4.767659999998935,
+   "min_thrust": 3.1805669209461485e-12,
+   "solve_time_max_ms": 5.505999999999999,
+   "solve_time_p99_ms": 4.58139,
+   "solve_time_median_ms": 1.774,
+   "failures": 0,
+   "diverged": false,
+   "offset_end_of_gust_m": 0.22770168418593917
+  },
+  "NMPC + disturbance EKF": {
+   "t_reach": 1.1400000000000001,
+   "final_error": 0.006508246751802663,
+   "max_tilt_deg": 30.274828989129468,
+   "max_thrust": 4.767659999999963,
+   "min_thrust": 9.136247314245338e-12,
+   "solve_time_max_ms": 4.771,
+   "solve_time_p99_ms": 3.5447099999999994,
+   "solve_time_median_ms": 1.8625,
+   "failures": 0,
+   "diverged": false,
+   "offset_end_of_gust_m": 0.012006254675188899,
+   "w_hat_end_of_gust": [
+    0.9110244088158219,
+    0.02770399964822931
+   ]
+  }
+ },
+ "hover_gust": {
+  "LQR": {
+   "max_deviation_m": 0.23404952956039574,
+   "offset_end_of_gust_m": 0.23404952956039574,
+   "final_error_m": 0.005726758621344555
+  },
+  "NMPC": {
+   "max_deviation_m": 0.2329366321559796,
+   "offset_end_of_gust_m": 0.2329366321559796,
+   "final_error_m": 0.0057290709808017265
+  },
+  "NMPC + disturbance EKF": {
+   "max_deviation_m": 0.06642708739957794,
+   "offset_end_of_gust_m": 0.005093219223308904,
+   "final_error_m": 0.003827619959624737
+  }
+ },
+ "gust_envelope": {
+  "LQR": [
+   [
+    0.25,
+    0.061312996836296,
+    0.061312996836296,
+    4.258779543895427
+   ],
+   [
+    0.5,
+    0.11944454399602261,
+    0.11944454399602261,
+    8.388498834853856
+   ],
+   [
+    0.75,
+    0.17709256289024206,
+    0.17709256289024206,
+    12.51482693485127
+   ],
+   [
+    1.0,
+    0.23404952956039574,
+    0.23404952956039574,
+    16.654370185285888
+   ],
+   [
+    1.5,
+    0.34522528088203885,
+    0.34522528088203885,
+    24.937424750807377
+   ],
+   [
+    2.0,
+    0.45161782468692135,
+    0.45161782468692135,
+    33.16922158658661
+   ],
+   [
+    2.5,
+    0.5508845670895742,
+    0.5519883063989552,
+    41.34324902226962
+   ]
+  ],
+  "NMPC": [
+   [
+    0.25,
+    0.061226959221970266,
+    0.061226959221970266,
+    4.252684792673466
+   ],
+   [
+    0.5,
+    0.11919171081885087,
+    0.11919171081885087,
+    8.347598751550336
+   ],
+   [
+    0.75,
+    0.17652636999721877,
+    0.17652636999721877,
+    12.384948131613276
+   ],
+   [
+    1.0,
+    0.2329366321559796,
+    0.2329366321559796,
+    16.34150002955503
+   ],
+   [
+    1.5,
+    0.3419877229769915,
+    0.3419877229769915,
+    23.913205730916317
+   ],
+   [
+    2.0,
+    0.44478861903166217,
+    0.44478861903166217,
+    30.272751859682614
+   ],
+   [
+    2.5,
+    1.2527048551522761,
+    1.2662255412959165,
+    30.43661029251615
+   ]
+  ],
+  "NMPC + disturbance EKF": [
+   [
+    0.25,
+    0.005083595130247215,
+    0.02170390016143472,
+    6.208987762559431
+   ],
+   [
+    0.5,
+    0.005114422036516574,
+    0.03646334453996025,
+    11.10341546357676
+   ],
+   [
+    0.75,
+    0.0051177010148708065,
+    0.05160414778178001,
+    15.895550490864972
+   ],
+   [
+    1.0,
+    0.005093219223308904,
+    0.06642708739957794,
+    20.545527928266797
+   ],
+   [
+    1.5,
+    0.004955351677072273,
+    0.09510505861756588,
+    28.937818334040923
+   ],
+   [
+    2.0,
+    0.004611563833369738,
+    0.13997504744106154,
+    30.353926222077998
+   ],
+   [
+    2.5,
+    0.15956418719535476,
+    0.2974085155040757,
+    30.374031831113083
+   ]
+  ]
+ },
+ "turbulence_mismatch": {
+  "NMPC": {
+   "t_reach": null,
+   "final_error": 0.23551512279636042,
+   "max_tilt_deg": 31.280626293402392,
+   "max_thrust": 4.767659999999741,
+   "min_thrust": 3.1805669209461485e-12,
+   "solve_time_max_ms": 6.647,
+   "solve_time_p99_ms": 6.057139999999999,
+   "solve_time_median_ms": 1.914,
+   "failures": 0,
+   "diverged": false
+  },
+  "NMPC + disturbance EKF": {
+   "t_reach": 2.08,
+   "final_error": 0.032854052994200654,
+   "max_tilt_deg": 32.547485654028826,
+   "max_thrust": 4.767659999999999,
+   "min_thrust": 9.136247314245338e-12,
+   "solve_time_max_ms": 5.614,
+   "solve_time_p99_ms": 5.013979999999997,
+   "solve_time_median_ms": 2.11,
+   "failures": 0,
+   "diverged": false
+  },
+  "plant": {
+   "m": 0.5346000000000001,
+   "L": 0.25,
+   "I": 0.0044044999999999996,
+   "tau_motor": 0.03,
+   "thrust_gain": 0.97,
+   "drag": 0.1,
+   "rot_drag": 0.0002
+  }
+ },
+ "obstacle": {
+  "t_reach": 2.06,
+  "final_error": 0.003846461333582609,
+  "max_tilt_deg": 27.14727896683615,
+  "max_thrust": 4.767659999999999,
+  "min_thrust": 8.362822893031425e-15,
+  "solve_time_max_ms": 4.224,
+  "solve_time_p99_ms": 4.017989999999998,
+  "solve_time_median_ms": 2.167,
+  "failures": 0,
+  "diverged": false,
+  "min_obstacle_clearance": 0.34913309102877477,
+  "min_vehicle_clearance": 0.04913309102877478
+ },
+ "horizon": [
+  {
+   "N": 10,
+   "horizon_s": 0.2,
+   "rti": true,
+   "J": 53.54093112740766,
+   "t_reach": 1.6400000000000001,
+   "final_error": 0.005853201760268589,
+   "max_tilt_deg": 30.377177399732737,
+   "max_thrust": 4.7676599999999985,
+   "min_thrust": 1.2971845819720329e-11,
+   "solve_time_max_ms": 1.9889999999999999,
+   "solve_time_p99_ms": 0.544359999999997,
+   "solve_time_median_ms": 0.2425,
+   "failures": 0,
+   "diverged": false
+  },
+  {
+   "N": 15,
+   "horizon_s": 0.3,
+   "rti": true,
+   "J": 53.444545739848394,
+   "t_reach": 1.46,
+   "final_error": 0.005854200375862909,
+   "max_tilt_deg": 30.274603129775908,
+   "max_thrust": 4.767659999999999,
+   "min_thrust": 1.7763568394002505e-15,
+   "solve_time_max_ms": 1.229,
+   "solve_time_p99_ms": 1.1237299999999995,
+   "solve_time_median_ms": 0.3875,
+   "failures": 0,
+   "diverged": false
+  },
+  {
+   "N": 20,
+   "horizon_s": 0.4,
+   "rti": true,
+   "J": 53.35047353013266,
+   "t_reach": 1.12,
+   "final_error": 0.005854945294200843,
+   "max_tilt_deg": 30.19466837772359,
+   "max_thrust": 4.767659999999999,
+   "min_thrust": 1.7763568394002505e-15,
+   "solve_time_max_ms": 3.522,
+   "solve_time_p99_ms": 2.1875799999999943,
+   "solve_time_median_ms": 0.5565,
+   "failures": 0,
+   "diverged": false
+  },
+  {
+   "N": 20,
+   "horizon_s": 0.4,
+   "rti": false,
+   "J": 53.34829468806631,
+   "t_reach": 1.12,
+   "final_error": 0.005889206406662484,
+   "max_tilt_deg": 30.193295502734667,
+   "max_thrust": 4.767659999999713,
+   "min_thrust": 1.0546042361569812e-06,
+   "solve_time_max_ms": 14.087,
+   "solve_time_p99_ms": 8.828549999999979,
+   "solve_time_median_ms": 1.5374999999999999,
+   "failures": 0,
+   "diverged": false
+  },
+  {
+   "N": 30,
+   "horizon_s": 0.6,
+   "rti": true,
+   "J": 53.333828979889766,
+   "t_reach": 1.1400000000000001,
+   "final_error": 0.005855099268355043,
+   "max_tilt_deg": 30.19828618671763,
+   "max_thrust": 4.7676599999999985,
+   "min_thrust": 2.2890578321721478e-11,
+   "solve_time_max_ms": 3.186,
+   "solve_time_p99_ms": 2.2731499999999927,
+   "solve_time_median_ms": 0.9115,
+   "failures": 0,
+   "diverged": false
+  },
+  {
+   "N": 45,
+   "horizon_s": 0.9,
+   "rti": true,
+   "J": 53.344623713308295,
+   "t_reach": 1.1400000000000001,
+   "final_error": 0.005855096535904474,
+   "max_tilt_deg": 30.211461528220674,
+   "max_thrust": 4.7676599999990374,
+   "min_thrust": 4.241318407594008e-11,
+   "solve_time_max_ms": 7.2589999999999995,
+   "solve_time_p99_ms": 3.2198999999999702,
+   "solve_time_median_ms": 1.1955,
+   "failures": 0,
+   "diverged": false
+  },
+  {
+   "N": 60,
+   "horizon_s": 1.2,
+   "rti": true,
+   "J": 53.34488110529268,
+   "t_reach": 1.1400000000000001,
+   "final_error": 0.005855088548661033,
+   "max_tilt_deg": 30.212906303865957,
+   "max_thrust": 4.767659999998935,
+   "min_thrust": 3.1805669209461485e-12,
+   "solve_time_max_ms": 5.6690000000000005,
+   "solve_time_p99_ms": 4.27025,
+   "solve_time_median_ms": 1.5695,
+   "failures": 0,
+   "diverged": false
+  },
+  {
+   "N": 60,
+   "horizon_s": 1.2,
+   "rti": false,
+   "J": 53.315823971474764,
+   "t_reach": 1.1400000000000001,
+   "final_error": 0.005889233180022089,
+   "max_tilt_deg": 30.222162496238948,
+   "max_thrust": 4.767659983155957,
+   "min_thrust": 1.9331912077322748e-06,
+   "solve_time_max_ms": 47.516999999999996,
+   "solve_time_p99_ms": 29.04755999999999,
+   "solve_time_median_ms": 4.2475,
+   "failures": 0,
+   "diverged": false
+  },
+  {
+   "N": 90,
+   "horizon_s": 1.8,
+   "rti": true,
+   "J": 53.34481575438323,
+   "t_reach": 1.1400000000000001,
+   "final_error": 0.005855088129983735,
+   "max_tilt_deg": 30.212960199732425,
+   "max_thrust": 4.767659999999468,
+   "min_thrust": 2.2790658249505213e-12,
+   "solve_time_max_ms": 8.106,
+   "solve_time_p99_ms": 6.571119999999999,
+   "solve_time_median_ms": 2.6069999999999998,
+   "failures": 0,
+   "diverged": false
+  }
+ ],
+ "step_sweep": {
+  "LQR": [
+   {
+    "d": 0.25,
+    "max_tilt_deg": 9.299286661778938,
+    "t_reach": 0.68,
+    "ok": true
+   },
+   {
+    "d": 0.5,
+    "max_tilt_deg": 18.337320529979237,
+    "t_reach": 0.8,
+    "ok": true
+   },
+   {
+    "d": 0.75,
+    "max_tilt_deg": 27.11130066781997,
+    "t_reach": 0.86,
+    "ok": true
+   },
+   {
+    "d": 1.0,
+    "max_tilt_deg": 35.6439331282575,
+    "t_reach": 0.96,
+    "ok": false
+   },
+   {
+    "d": 1.5,
+    "max_tilt_deg": 53.088155044751815,
+    "t_reach": 1.3,
+    "ok": false
+   },
+   {
+    "d": 2.0,
+    "max_tilt_deg": 76.2796409311763,
+    "t_reach": 1.56,
+    "ok": false
+   },
+   {
+    "d": 2.5,
+    "max_tilt_deg": 999.0,
+    "t_reach": null,
+    "ok": false
+   },
+   {
+    "d": 3.0,
+    "max_tilt_deg": 360.7074025962358,
+    "t_reach": null,
+    "ok": false
+   }
+  ],
+  "NMPC": [
+   {
+    "d": 0.25,
+    "max_tilt_deg": 9.12997994380269,
+    "t_reach": 0.68,
+    "ok": true
+   },
+   {
+    "d": 0.5,
+    "max_tilt_deg": 17.567497204917057,
+    "t_reach": 0.8,
+    "ok": true
+   },
+   {
+    "d": 0.75,
+    "max_tilt_deg": 25.052464288228713,
+    "t_reach": 0.86,
+    "ok": true
+   },
+   {
+    "d": 1.0,
+    "max_tilt_deg": 30.18895976224183,
+    "t_reach": 0.9,
+    "ok": true
+   },
+   {
+    "d": 1.5,
+    "max_tilt_deg": 30.205870118906905,
+    "t_reach": 1.02,
+    "ok": true
+   },
+   {
+    "d": 2.0,
+    "max_tilt_deg": 30.322250930571027,
+    "t_reach": 1.12,
+    "ok": true
+   },
+   {
+    "d": 2.5,
+    "max_tilt_deg": 30.282946470646465,
+    "t_reach": 1.16,
+    "ok": true
+   },
+   {
+    "d": 3.0,
+    "max_tilt_deg": 30.429006863097598,
+    "t_reach": 1.68,
+    "ok": true
+   }
+  ]
+ },
+ "monte_carlo": {
+  "NMPC": {
+   "success": 0.04666666666666667,
+   "final_error_median_mm": 127.72486083529166,
+   "final_error_p95_mm": 42108.84691434568,
+   "t_reach_median_s": 2.44,
+   "max_tilt_deg": 173.68487814689007,
+   "solve_time_p99_ms": 11.521399299999995,
+   "max_thrust": 4.76766,
+   "min_thrust": 0.0
+  },
+  "NMPC + disturbance EKF": {
+   "success": 0.9533333333333334,
+   "final_error_median_mm": 10.285746425732034,
+   "final_error_p95_mm": 23.267847631668623,
+   "t_reach_median_s": 1.3,
+   "max_tilt_deg": 35.67877733362286,
+   "solve_time_p99_ms": 6.339493199999993,
+   "max_thrust": 4.76766,
+   "min_thrust": 0.0
+  }
+ },
+ "there_and_back": {
+  "NMPC + disturbance EKF": {
+   "t_reach": 6.3,
+   "final_error": 0.0032407879862135437,
+   "max_tilt_deg": 30.274828988978072,
+   "max_thrust": 4.767659999999963,
+   "min_thrust": 1.0472941279555487e-13,
+   "solve_time_max_ms": 4.792,
+   "solve_time_p99_ms": 4.132419999999999,
+   "solve_time_median_ms": 1.5765,
+   "failures": 0,
+   "diverged": false
+  },
+  "NMPC": {
+   "t_reach": 6.24,
+   "final_error": 0.002359969892876872,
+   "max_tilt_deg": 30.322059613718917,
+   "max_thrust": 4.767659999999971,
+   "min_thrust": 9.325873406851315e-15,
+   "solve_time_max_ms": 4.875,
+   "solve_time_p99_ms": 2.7468399999999993,
+   "solve_time_median_ms": 1.1355,
+   "failures": 0,
+   "diverged": false
+  }
+ },
+ "requirements": [
+  {
+   "id": "REQ-01",
+   "requirement": "Design model equals the independent plant without model errors (< 1e-6 over one interval)",
+   "results": {
+    "50 random states and inputs": [
+     true,
+     "6.5e-09"
+    ]
+   }
+  },
+  {
+   "id": "REQ-02",
+   "requirement": "Rotor thrust 0 \u2264 u \u2264 4.77 N at all times",
+   "results": {
+    "NMPC, all scenarios": [
+     true,
+     "0.00 \u2026 4.77 N"
+    ],
+    "Monte Carlo": [
+     true,
+     "within limits"
+    ]
+   }
+  },
+  {
+   "id": "REQ-03",
+   "requirement": "Pitch |\u03b8| \u2264 32\u00b0 in closed loop (30\u00b0 in the controller)",
+   "results": {
+    "NMPC, nominal flight": [
+     true,
+     "30.2\u00b0"
+    ],
+    "LQR, nominal flight": [
+     false,
+     "523\u00b0"
+    ]
+   }
+  },
+  {
+   "id": "REQ-04",
+   "requirement": "Reach a target 2.24 m away within 2 s (within 5 cm, held 0.5 s)",
+   "results": {
+    "NMPC": [
+     true,
+     "1.14 s"
+    ],
+    "LQR": [
+     false,
+     "not reached (diverged)"
+    ]
+   }
+  },
+  {
+   "id": "REQ-05",
+   "requirement": "Real time: 99 % of the solves within the 20 ms control interval",
+   "results": {
+    "RTI, N = 60": [
+     true,
+     "4.3 ms"
+    ],
+    "SQP, N = 60": [
+     false,
+     "29.0 ms"
+    ]
+   }
+  },
+  {
+   "id": "REQ-06",
+   "requirement": "1 N gust in hover: offset \u2264 2 cm at the end of the gust and deviation \u2264 10 cm",
+   "results": {
+    "LQR": [
+     false,
+     "23.4 / 23.4 cm"
+    ],
+    "NMPC": [
+     false,
+     "23.3 / 23.3 cm"
+    ],
+    "NMPC + disturbance EKF": [
+     true,
+     "0.5 / 6.6 cm"
+    ]
+   }
+  },
+  {
+   "id": "REQ-07",
+   "requirement": "Obstacle: the vehicle (0.30 m disc) never touches the pole",
+   "results": {
+    "NMPC + EKF, with gust": [
+     true,
+     "4.9 cm"
+    ]
+   }
+  },
+  {
+   "id": "REQ-08",
+   "requirement": "\u2265 95 % success with model errors, turbulence, gusts, noise and delay (target within 3 s, within 5 cm at the end)",
+   "results": {
+    "NMPC": [
+     false,
+     "5 %"
+    ],
+    "NMPC + disturbance EKF": [
+     true,
+     "95 %"
+    ]
+   }
+  }
+ ],
+ "run_time_s": 908.8767976760864
+}
